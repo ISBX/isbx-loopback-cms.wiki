@@ -5,7 +5,7 @@
 This package is intended to be used as a Node Module. You should install the package with the command:
 
 ```
-npm ssh://git@bitbucket.org/isbx/npm-isbx-loopback-cms.git
+npm ssh://https://github.com/ISBX/isbx-loopback-cms.git
 ```
 
 You can include it in your package.json using
@@ -13,7 +13,7 @@ You can include it in your package.json using
 ```
 {
     "isbx-loopback-cms": 
-    "git+ssh://git@bitbucket.org/isbx/npm-isbx-loopback-cms.git"
+    "git+https://github.com/ISBX/isbx-loopback-cms.git"
 }
 ```
 ### Loopback Boot Script ###
@@ -26,13 +26,13 @@ The `boot-cms.js` setups the CMS URL route and path to the `config.json` needed 
 ### Setting up the CMS config.json
 The last step before you can run the CMS the boot-cms.js references `/CMS/config.json`, which is needed to setup your CMS navigation. The following `config.json` will use the built-in Loopback `User` Model for authentication. If no user record exists the system will create a default `admin@example.com` account with password `password` and also create a `SuperAdmin` role. To override and provide your own Model for authentication replace references to `User/Users` below.
 
-If you already have your own `User` Model, you can follow the instructions for [setting up roles](https://bitbucket.org/isbx/npm-isbx-loopback-cms/wiki/Managing%20roles) in the CMS.
+If you already have your own `User` Model, you can follow the instructions for [setting up roles](https://github.com/ISBX/isbx-loopback-cms/wiki/Managing-Roles) in the CMS.
 
 You can easily override built-in CMS files like CSS, HTML, and Javascript files via the `private.src` property in the `config.json`. This path maps over the CMS exposed public path so you can add static files like images, etc.
 
 You can include a custom css URI path to provide your own CMS styling in the `public.css` property. 
 
-If you'd like to include additional CSS and JavaScript files you can use the `public.customModules` property. See the [Custom Modules section](https://bitbucket.org/isbx/npm-isbx-loopback-cms/wiki/Custom%20Modules) for more details.
+If you'd like to include additional CSS and JavaScript files you can use the `public.customModules` property. See the [Custom Modules section](https://github.com/ISBX/isbx-loopback-cms/wiki/Custom-Modules) for more details.
 
 ```
 {
