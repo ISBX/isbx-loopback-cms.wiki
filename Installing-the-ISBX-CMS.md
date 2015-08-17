@@ -23,6 +23,22 @@ cp node_modules/isbx-loopback-cms/boot-cms.example.js server/boot/boot-cms.js
 ```
 The `boot-cms.js` setups the CMS URL route and path to the `config.json` needed to configure the CMS Navigation. See below for further instructions.
 
+### Make sure Role and RoleMapping models REST APIs are available ###
+In order for the CMS to authenticate and pull user Role and RoleMapping permissions you will need to modify `/server/model-config.json` and make sure to make Role and RoleMapping public by adding the following lines.
+
+```
+"RoleMapping": {
+    "dataSource": "db",
+    "public": true
+},
+"Role": {
+    "dataSource": "db",
+    "public": true
+}
+```
+
+Make sure to set the dataSource appropriately. The above uses an in-memory table for Role and RoleMapping. What we recommend is to create the Role and RoleMapping tables in your database so you can persist the Role and RoleMapping data.
+
 ### Setting up the CMS config.json
 The last step before you can run the CMS the boot-cms.js references `/CMS/config.json`, which is needed to setup your CMS navigation. The following `config.json` will use the built-in Loopback `User` Model for authentication. If no user record exists the system will create a default `admin@example.com` account with password `password` and also create a `SuperAdmin` role. To override and provide your own Model for authentication replace references to `User/Users` below.
 
