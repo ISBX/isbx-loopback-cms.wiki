@@ -121,7 +121,6 @@ Here's an example:
     }
 ```
 
-
 ## Checkbox (Boolean Fields)
 
 ## Reference Field
@@ -141,3 +140,8 @@ Here's an example:
 ## Reference List (Sortable)
 
 ## Custom List (Sortable)
+
+## Other Field Configurations and Customizations
+* Set a field to readonly by setting `display.readonly` to `true`. 
+* Want to write your own default value logic? Set the `display.evalDefault` with some javascript like `new Date()`. This will render the current date/time in the field. You can also reference LoopBack's session cookies by setting evalDefault to `$cookies.userId` will return the current logged in user's ID value.
+* Want to force the default value on every save? This is useful for a last updated date field. You can set `display.forceDefaultOnSave` to `true`.
