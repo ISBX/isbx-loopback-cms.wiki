@@ -2,18 +2,76 @@ When editing model data the CMS utilizes the LoopBack's Model JSON structure to 
 
 Here's an example of a User model in which we have defined password fields, profile photo upload, text fields, and even a multiple role selector:
 
-![ISBX CMS Model Edit View](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/CMS_screenshot_account_edit.png?raw=true)
+![ISBX CMS Model Edit View](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/CMS_screenshot_account_edit.png)
 
 
-## Labels
+## Customizing Field Labels and Descriptions
+The LoopBack Model JSON files provide property definitions for your Model. The Model Edit View by default uses the property key if no label is defined. However, to provide a friendly label and description you can add some custom JSON properties.
 
+![ISBX CMS Field customizing label sna descriptions](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_label_description_options.png)
 
+In the above example we have a password field and to customize the field label and description that shows below the text field you can modify your Model JSON with the `display.label` and `display.description` options.
 
-## Field Descriptions
+```
+"password": {
+      "type": "String",
+      "required": false,
+      "length": 512,
+      "precision": null,
+      "scale": null,
+      "display": {
+        "label": "Password",
+        "type": "password",
+        "pattern": "/^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{6,}$/",
+        "description": "Password must contain at least 1 upper case letter, 1 number, and at least 6 characters long."
+      }
+    }
+```
 
 ## Multi-line Text Field
+![ISBX CMS Multi-line Text Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_textarea.png?raw=true)
+
+By default the CMS will use a single-line text field for editing. However, you can customize the field type by setting the `display.type` property to "textarea".
+
+```
+"snippet": {
+      "type": "String",
+      "required": false,
+      "length": 65535,
+      "precision": null,
+      "scale": null,
+      "display": {
+        "label": "Snippet",
+        "type": "textarea"
+      }
+    }
+```
 
 ## Drop-down Lists
+![ISBX CMS Drop-down List](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_dropdown.png)
+If you want to add a drop-down list with a fixed number of items to choose from you can set the `display.type` to "select" and set the `display.options` property with the options to choose from:
+
+```
+"template": {
+      "type": "String",
+      "required": false,
+      "length": 32,
+      "precision": null,
+      "scale": null,
+      "display": {
+        "label": "Template",
+        "type": "select",
+        "options": {
+          "index": "Home Page",
+          "about": "About Page",
+          "team": "Team",
+          "privacy": "Privacy Policy",
+          "terms": "Terms & Conditions"
+        }
+      }
+    }
+```
+Notice above that the `display.options` property is defined as a key/value pair. You can also pass in an Array of strings instead.
 
 ## Multi-select Checkboxes
 
