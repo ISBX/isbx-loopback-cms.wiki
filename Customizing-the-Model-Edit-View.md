@@ -79,11 +79,48 @@ Notice above that the `display.options` property is defined as a key/value pair.
 If you want to setup a multiple choice field you can specific "multi-select" in `display.type`. The `display.options` can be an Array of strings or Object with key/value pair similar to the Drop-down List above. In terms of output from the field you can set the desired output by setting `display.output` with "comma", "object", or "array".
 
 Output description:
+
 `comma` - returns a comma separated string of the choices selected.
+
 `object` - returns a key/value pair JSON object
+
 `array` - returns a JavaScript Array of String
 
 ## Date/Time Selector
+![ISBX CMS Date/Time Selector](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_date_selector.png)
+
+The Date/Time selector allows you to display friendly date and/or time values. It also utilizes a date widget and time selector widget for setting the fields and is based on [bootstrap-datetimepicker](https://github.com/eonasdan/bootstrap-datetimepicker) by Eonasdan. 
+
+You can specify the `display.type` to `datetime`. You can also configure if you want to display date only, time only, or both date and time. To do this you need to set the `display.options.format` to limit only the date values, time values, or combination of both date and time values. See the bootstrap-datetimepicker documentation for more details.
+
+Example Formatters:
+
+`YYYY-MM-DD` or `MM/DD/YYYY` - date only
+
+`h:mm A` - time only
+
+`MM/DD/YYYY h:mm A` date and time
+
+Lastly, the date picker popup defaults to today's date. If you are implementing a field requiring dates in the past or future like a Birth Date field, you'll want to set the `display.options.viewMode` to "years". This will start the date picker popup with the year selector first.
+
+Here's an example:
+```
+"birthDate": {
+      "type": "Date",
+      "required": false,
+      "length": null,
+      "precision": null,
+      "scale": null,
+      "display": {
+        "label": "Birth Date",
+        "options": {
+          "format": "YYYY-MM-DD",
+          "viewMode": "years"
+        }
+      }
+    }
+```
+
 
 ## Checkbox (Boolean Fields)
 
