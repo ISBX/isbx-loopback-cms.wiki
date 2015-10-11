@@ -62,7 +62,7 @@ If you want to add a drop-down list with a fixed number of items to choose from 
         "label": "Template",
         "type": "select",
         "options": {
-          "index": "Home Page",
+          "index": "Index (Home Page)",
           "about": "About Page",
           "team": "Team",
           "privacy": "Privacy Policy",
@@ -74,6 +74,14 @@ If you want to add a drop-down list with a fixed number of items to choose from 
 Notice above that the `display.options` property is defined as a key/value pair. You can also pass in an Array of strings instead.
 
 ## Multi-select Checkboxes
+![ISBX CMS Multi-select Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_multiple_choice.png)
+
+If you want to setup a multiple choice field you can specific "multi-select" in `display.type`. The `display.options` can be an Array of strings or Object with key/value pair similar to the Drop-down List above. In terms of output from the field you can set the desired output by setting `display.output` with "comma", "object", or "array".
+
+Output description:
+`comma` - returns a comma separated string of the choices selected.
+`object` - returns a key/value pair JSON object
+`array` - returns a JavaScript Array of String
 
 ## Date/Time Selector
 
