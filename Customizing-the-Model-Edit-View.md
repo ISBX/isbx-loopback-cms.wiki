@@ -122,8 +122,42 @@ Here's an example:
 ```
 
 ## Checkbox (Boolean Fields)
+If you have a `boolean` type field and want to display a checkbox you can set `display.type` to "boolean".
 
-## Reference Field
+## Type-Ahead Reference Field
+![ISBX CMS Reference Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_reference_field.png)
+
+The great thing about LoopBack is its ability to automate the creation of relational REST APIs. We can utilize this in the CMS if you are looking to reference other Model data. For example, in the situation you want to reference an ID of a related model you can use the following JSON:
+
+```
+"clientId": {
+      "type": "Number",
+      "required": false,
+      "length": null,
+      "precision": 10,
+      "scale": 0,
+      "display": {
+        "label": "Client",
+        "type": "reference",
+        "options": {
+           "model": "Client",
+           "key": "clientId",
+           "searchField": "clientName",
+           "placeholder": "Select the Client",
+           "matchTemplate": "{{ $select.selected.clientName }}",
+           "choiceTemplate": "{{ item.clientName }}"
+        }
+      }
+    }
+```
+
+In the above example a type-ahead field is created allowing you to start typing and the CMS will query the Client model and populate a drop-down list with choices. You can specify how you want the data formatted in the drop-down list using the `display.options.matchTemplate` and `display.options.choiceTemplate` properties. 
+
+The type-ahead reference field uses the [Angular UI Select](https://github.com/angular-ui/ui-select) directive. 
+
+If you would like to write your own lookup API call rather than using LoopBack's built-in REST API, you can set `display.options.api` with your own REST API call.
+
+If you want the ability to allow the user to clear the field after selecting an item you can set `display.options.allowClear` to `true`.
 
 ## Multi-Reference Field
 
