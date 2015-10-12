@@ -195,7 +195,8 @@ Currently, the File Upload field is designed to work only with Amazon Web Servic
 > Documentation coming soon...
 
 ## Reference List (Sortable)
-[https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_reference_list_sortable.png](ISBX CMS Reference List Sortable Field)
+![ISBX CMS Reference List Sortable Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_reference_list_sortable.png)
+
 
 > Documentation coming soon...
 
