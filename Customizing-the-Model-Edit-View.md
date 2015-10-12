@@ -167,20 +167,44 @@ Similar to the above Type-Ahead Reference Field. The Multi-Reference Field allow
 Because this type of field is designed to work with a junction table (model) in a many-to-many relationship you will need to declare the configuration for this model in the main `display` property of the model JSON. Please see the [Managing Roles](https://github.com/ISBX/isbx-loopback-cms/wiki/Managing-Roles) Wiki for an example of the multi-reference field implementation.
 
 ## Image Upload
+![ISBX CMS Image Upload Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_image_upload.png)
+
+> Documentation coming soon...
+
+Currently, the Image Upload field is designed to work only with Amazon Web Services (AWS) S3 Buckets. Other implementations are welcome. Please contact us if you'd like to contribute.
 
 ## File Upload
 
+> Documentation coming soon...
+
+Currently, the File Upload field is designed to work only with Amazon Web Services (AWS) S3 Buckets. Other implementations are welcome. Please contact us if you'd like to contribute.
+
 ## Slider
+![ISBX CMS Slider Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_slider.png)
+
+> Documentation coming soon...
 
 ## Password Field
+![ISBX CMS Password Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_password_text_field.png)
+
+> Documentation coming soon...
 
 ## WYSIWYG and HTML Code Editor 
+![ISBX CMS WYSIWYG Editor and HTML Editor](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_wysiwyg.png)
+
+> Documentation coming soon...
 
 ## Reference List (Sortable)
+[https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_reference_list_sortable.png](ISBX CMS Reference List Sortable Field)
+
+> Documentation coming soon...
 
 ## Custom List (Sortable)
 
+> Documentation coming soon...
+
 ## Other Field Configurations and Customizations
+
 * Set a field to readonly by setting `display.readonly` to `true`. 
 * Want to write your own default value logic? Set the `display.evalDefault` with some javascript like `new Date()`. This will render the current date/time in the field. You can also reference LoopBack's session cookies by setting evalDefault to `$cookies.userId` will return the current logged in user's ID value.
 * Want to force the default value on every save? This is useful for a last updated date field. You can set `display.forceDefaultOnSave` to `true`.
