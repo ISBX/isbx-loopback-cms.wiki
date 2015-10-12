@@ -160,6 +160,11 @@ If you would like to write your own lookup API call rather than using LoopBack's
 If you want the ability to allow the user to clear the field after selecting an item you can set `display.options.allowClear` to `true`.
 
 ## Multi-Reference Field
+![ISBX CMS Multi-Select Reference Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_multi_select_reference.png)
+
+Similar to the above Type-Ahead Reference Field. The Multi-Reference Field allows you to select more than one reference. This is useful in a many-to-many situation where you want to manage and assign multiple reference values. For example, when managing user roles while editing a user model you could use this field to allow adding/removing different roles. It's also useful for managing categories and tags. The multi-reference field uses the [Angular UI Select](https://github.com/angular-ui/ui-select) directive. 
+
+Because this type of field is designed to work with a junction table (model) in a many-to-many relationship you will need to declare the configuration for this model in the main `display` property of the model JSON. Please see the [Managing Roles](https://github.com/ISBX/isbx-loopback-cms/wiki/Managing-Roles) Wiki for an example of the multi-reference field implementation.
 
 ## Image Upload
 
