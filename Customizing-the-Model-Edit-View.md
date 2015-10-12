@@ -4,6 +4,22 @@ Here's an example of a User model in which we have defined password fields, prof
 
 ![ISBX CMS Model Edit View](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/CMS_screenshot_account_edit.png)
 
+## Available Field Types
+
+* [Multi-line Text Field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#multi-line-text-field)
+* [Drop-down Lists](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#drop-down-lists)
+* [Multi-select Checkboxes](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#multi-select-checkboxes)
+* [Date/Time Selector](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#datetime-selector)
+* [Checkbox (Boolean Fields)](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#checkbox-boolean-fields)
+* [Type-Ahead Reference Field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#type-ahead-reference-field)
+* [Multi-Reference field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#multi-reference-field)
+* [Image Upload Field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#image-upload)
+* [File Upload Field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#file-upload)
+* [Slider](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#slider)
+* [Password Field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#password-field)
+*[WYSIWYG and HTML Code Editor](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#wysiwyg-and-html-code-editor)
+* [Reference List (Sortable)](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#reference-list-sortable)
+* [Custom List (Sortable)](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#custom-list-sortable)
 
 ## Customizing Field Labels and Descriptions
 The LoopBack Model JSON files provide property definitions for your Model. The Model Edit View by default uses the property key if no label is defined. However, to provide a friendly label and description you can add some custom JSON properties.
