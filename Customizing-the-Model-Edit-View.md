@@ -17,7 +17,7 @@ Here's an example of a User model in which we have defined password fields, prof
 * [File Upload Field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#file-upload)
 * [Slider](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#slider)
 * [Password Field](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#password-field)
-*[WYSIWYG and HTML Code Editor](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#wysiwyg-and-html-code-editor)
+* [WYSIWYG and HTML Code Editor](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#wysiwyg-and-html-code-editor)
 * [Reference List (Sortable)](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#reference-list-sortable)
 * [Custom List (Sortable)](https://github.com/ISBX/isbx-loopback-cms/wiki/Customizing-the-Model-Edit-View#custom-list-sortable)
 
