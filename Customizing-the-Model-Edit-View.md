@@ -182,17 +182,69 @@ Currently, the File Upload field is designed to work only with Amazon Web Servic
 ## Slider
 ![ISBX CMS Slider Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_slider.png)
 
-> Documentation coming soon...
+The slider field utilizes the [ng-slider](https://github.com/darul75/ng-slider) directive. It allows the definition of a minimum and maximum range for the slider and returns a value that is semicolon separated. 
+
+```
+"sliderExample": {
+          display: { 
+            label: "Slider Example",
+            type: "slider",
+            options: {       
+              from: 0,
+              to: 150,
+              step: 1,
+              dimension: "M"
+            }
+          } 
+        }
+```
+In the above JSON declaration the `display.options` contains the `from` and `to` properties that define the minimum and maximum values for the slider. The `step` property represents the increment for each tick in the slider. Lastly the `dimension` represents the suffix for the `from` and `to` values.
 
 ## Password Field
 ![ISBX CMS Password Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_password_text_field.png)
 
-> Documentation coming soon...
+The password field is a typical HTML input with type `password`. When specifying the text field you can also pass in a `display.pattern` property with the regex for the password requirements. 
+
+```
+"password": {
+      "type": "String",
+      "required": false,
+      "length": 512,
+      "precision": null,
+      "scale": null,
+      "display": {
+        "label": "Password",
+        "type": "password",
+        "pattern": "/^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{6,}$/",
+        "description": "Password must contain at least 1 upper case letter, 1 number, and at least 6 characters long."
+      }
+    }
+```
 
 ## WYSIWYG and HTML Code Editor 
 ![ISBX CMS WYSIWYG Editor and HTML Editor](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_wysiwyg.png)
 
-> Documentation coming soon...
+The WYSIWYG editor utilizes the [bootstrap-wysiwyg](https://github.com/mindmup/bootstrap-wysiwyg) library. We created our own Angular directive in the CMS for this UI control and also added a few customizations. The WYSIWYG editor has a custom image upload component and also integrated an HTML editor where we implemented the [ACE](http://ace.c9.io/) code editor.
+
+```
+"body": {
+      "type": "String",
+      "required": false,
+      "length": 4294967295,
+      "precision": null,
+      "scale": null,
+      "display": {
+        "label": "Body",
+        "type": "wysiwyg",
+        "options": {
+          "allowImageUpload": true,
+          "imagePath": "images"
+        }
+      }
+    }
+```
+
+The image upload is optional via the `display.options.allowImageUpload` property. The `display.options.imagepath` property specifies the AWS S3 bucket path to store the uploaded image.
 
 ## Reference List (Sortable)
 ![ISBX CMS Reference List Sortable Field](https://github.com/ISBX/isbx-loopback-cms/blob/master/wiki/images/control_reference_list_sortable.png)
